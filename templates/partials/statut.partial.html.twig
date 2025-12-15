@@ -1,0 +1,12 @@
+{# 
+    On attend une variable 'statut' (qui est un booléen true/false) 
+    ou 'employe' dont on vérifie la propriété isArchived
+#}
+
+{% if statut == true %}
+    {# Si isArchived est VRAI -> Rouge #}
+    <span class="badge bg-danger">Archivé</span>
+{% else %}
+    {# Si isArchived est FAUX -> Vert #}
+    <span class="badge bg-success">Actif</span>
+{% endif %}
